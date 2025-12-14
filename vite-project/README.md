@@ -1,16 +1,96 @@
-# React + Vite
+# Sweet Shop Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack **Sweet Shop Management System** built using **Spring Boot** for the backend and **React (Vite)** for the frontend.  
+The application supports user authentication, role-based access control, inventory management, and purchasing functionality.
 
-Currently, two official plugins are available:
+This project was developed as part of a technical assignment with a strong focus on clean architecture, security, and transparent AI usage.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## Project Overview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The system allows users to register, log in, browse available sweets, and purchase them.  
+Admin users can manage the sweets inventory by adding, updating, or deleting items.
 
-## Expanding the ESLint configuration
+The backend exposes RESTful APIs secured with JWT authentication, and the frontend consumes these APIs to provide a modern single-page application (SPA).
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Features
+
+### User Features
+- User registration and login
+- JWT-based authentication
+- View all available sweets
+- Search sweets
+- Purchase sweets (purchase button disabled when quantity is zero)
+
+### Admin Features
+- Admin login
+- Add new sweets
+- Update sweet details
+- Delete sweets
+- Inventory management
+
+---
+
+## Tech Stack
+
+### Backend
+- Java (Core Java)
+- Spring Boot
+- Spring Security
+- JWT Authentication
+- PostgreSQL
+- Maven
+
+### Frontend
+- React (Vite)
+- JavaScript
+- HTML, CSS
+- Axios
+- React Router
+
+### Tools
+- Postman (API testing)
+- Git & GitHub
+
+---
+
+## Project Structure
+
+```text
+sweet-shop-backend-final/
+└── sweet-shop-backend/
+    └── Spring Boot backend source code
+
+Sweet-shop-frontend/
+└── vite-project/
+    └── React frontend source code
+
+
+
+## Backend Overview
+
+The backend of this application is built using **Spring Boot** and follows a layered architecture consisting of controllers, services, repositories, and configuration layers.
+
+Key backend responsibilities include:
+- User authentication and authorization using **Spring Security and JWT**
+- Role-based access control (Admin and User)
+- CRUD operations for sweets inventory
+- Secure REST API design
+- Database interaction using **PostgreSQL**
+- Exception handling and validation
+
+All backend APIs were tested using **Postman** to ensure correctness and security.
+
+
+## About Me
+
+I am a backend-focused developer with strong experience in **Core Java and Spring Boot**, particularly in building secure REST APIs, implementing JWT-based authentication, and working with relational databases like **PostgreSQL**.
+
+I am comfortable with backend concepts such as authentication, authorization, role-based access control, validation, exception handling, and API testing using **Postman**.
+
+I have a solid foundation in **HTML, CSS, and JavaScript**, and I am currently expanding my skills in **React** by building real-world projects. For the frontend of this project, I followed a guided and iterative approach while actively learning React concepts such as components, routing, and API integration.
+
+This project reflects my strength in backend development and my willingness to learn and adapt to new technologies on the frontend.
